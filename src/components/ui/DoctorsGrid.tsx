@@ -14,7 +14,7 @@ const doctors = [
     id: 1,
     name: "Dr. Charles Kolade",
     role: "Consultant Gynaecologist",
-    image: "https://images.unsplash.com/photo-1594824436951-bc4a2a62d40d?q=80&w=800&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=800&auto=format&fit=crop",
   },
   {
     id: 2,

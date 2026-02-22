@@ -72,7 +72,7 @@ export default function HeroSection() {
 
           <div className="hero-image-anim relative h-[500px] lg:h-[700px] w-full rounded-2xl lg:rounded-[40px] overflow-hidden shadow-2xl">
             <Image 
-              src="https://images.unsplash.com/photo-1532938911079-1b06ac7ce228?q=80&w=2000&auto=format&fit=crop"
+              src="https://images.unsplash.com/photo-1584516150909-c43483ee7932?q=80&w=2000&auto=format&fit=crop"
               alt="Caring fertility doctor holding specialized medical equipment"
               fill
               priority
