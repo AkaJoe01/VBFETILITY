@@ -32,8 +32,8 @@ export default function ContactPage() {
               <div>
                 <h3 className="text-xl font-heading font-semibold text-blue-900 mb-2">Visit Our Clinic</h3>
                 <p className="text-gray-600 leading-relaxed">
-                  123 Fertility Way,<br/>
-                  Victoria Island, Lagos,<br/>
+                  VineBranch Fertility Center,<br/>
+                  Ibadan, Oyo State,<br/>
                   Nigeria
                 </p>
               </div>
@@ -46,10 +46,10 @@ export default function ContactPage() {
               <div>
                 <h3 className="text-xl font-heading font-semibold text-blue-900 mb-2">Call Us Directly</h3>
                 <p className="text-gray-600 leading-relaxed mb-1">
-                  New Patients: <a href="tel:+2348000000000" className="text-blue-600 hover:underline">+234 800 000 0000</a>
+                  Support Desk: <a href="tel:+2348064819901" className="text-blue-600 hover:underline">+234 806 481 9901</a>
                 </p>
                 <p className="text-gray-600 leading-relaxed">
-                  Existing Patients: <a href="tel:+2348000000001" className="text-blue-600 hover:underline">+234 800 000 0001</a>
+                  Consultation: <a href="tel:+2348064819901" className="text-blue-600 hover:underline">+234 806 481 9901</a>
                 </p>
               </div>
             </div>

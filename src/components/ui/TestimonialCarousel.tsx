@@ -14,21 +14,21 @@ const testimonials = [
     text: "After three years of trying, VB Fertility Center gave us the miracle we always prayed for. The staff treated us like family, and Dr. Johnson was incredibly supportive throughout our IVF journey.",
     author: "Sarah & Mark",
     treatment: "IVF Success",
-    image: "https://images.unsplash.com/photo-1544126592-807ade215a0b?q=80&w=400&auto=format&fit=crop"
+    image: "https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?q=80&w=400&auto=format&fit=crop"
   },
   {
     id: 2,
     text: "I froze my eggs at 32. The process was explained so clearly, and the facility felt more like a luxury spa than a clinic. I feel so much peace of mind knowing I have options for the future.",
     author: "Elena T.",
     treatment: "Egg Freezing",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=400&auto=format&fit=crop"
+    image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=400&auto=format&fit=crop"
   },
   {
     id: 3,
     text: "The male fertility specialists here are top-notch. They handled our case with extreme discretion and professionalism. Today, we are proud parents of a beautiful baby boy.",
     author: "David L.",
     treatment: "Male Fertility / ICSI",
-    image: "https://images.unsplash.com/photo-1549488344-1f9b8d2bd1f3?q=80&w=400&auto=format&fit=crop"
+    image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=400&auto=format&fit=crop"
   }
 ];
 

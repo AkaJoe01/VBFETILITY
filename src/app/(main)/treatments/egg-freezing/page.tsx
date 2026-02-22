@@ -16,7 +16,7 @@ export default function EggFreezingPage() {
       <section className="bg-blue-900 text-white flex items-center justify-center text-center py-24 px-4 relative overflow-hidden">
         <div className="absolute inset-0 opacity-20">
           <Image 
-            src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=2000&auto=format&fit=crop"
+            src="https://images.unsplash.com/photo-1579154204601-01588f351e67?q=80&w=2000&auto=format&fit=crop"
             alt="Laboratory Freezing"
             fill
             className="object-cover"

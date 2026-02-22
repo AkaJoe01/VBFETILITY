@@ -12,26 +12,26 @@ gsap.registerPlugin(ScrollTrigger);
 const doctors = [
   {
     id: 1,
-    name: "Dr. Sarah Johnson",
-    role: "Lead Reproductive Endocrinologist",
-    image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=800&auto=format&fit=crop",
+    name: "Dr. Charles Kolade",
+    role: "Consultant Gynaecologist",
+    image: "https://images.unsplash.com/photo-1594824436951-bc4a2a62d40d?q=80&w=800&auto=format&fit=crop",
   },
   {
     id: 2,
-    name: "Dr. Michael Chen",
+    name: "Ademola Aladejare",
     role: "Senior Embryologist",
     image: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=800&auto=format&fit=crop",
   },
   {
     id: 3,
-    name: "Dr. Elena Rodriguez",
-    role: "Fertility Specialist",
+    name: "Dr. Gbolahan Obajimi",
+    role: "Consultant Gynecologist",
     image: "https://images.unsplash.com/photo-1537368910025-700350fe46c7?q=80&w=800&auto=format&fit=crop",
   },
   {
     id: 4,
-    name: "Dr. James Wilson",
-    role: "Male Fertility Expert",
+    name: "Dr. Paul Faduola",
+    role: "Laboratory Director",
     image: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?q=80&w=800&auto=format&fit=crop",
   },
 ];

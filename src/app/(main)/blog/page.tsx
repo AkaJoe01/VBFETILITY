@@ -16,8 +16,8 @@ const blogPosts = [
     date: "Feb 10, 2024",
     author: "Dr. Sarah Johnson",
     category: "Reproductive Health",
-    image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=800&auto=format&fit=crop",
-    slug: "#"
+    image: "https://images.unsplash.com/photo-1579154204601-01588f351e67?q=80&w=800&auto=format&fit=crop",
+    slug: "/blog/endometriosis-fertility"
   },
   {
     id: 2,
@@ -26,8 +26,8 @@ const blogPosts = [
     date: "Jan 28, 2024",
     author: "VB Fertility Team",
     category: "Patient Support",
-    image: "https://images.unsplash.com/photo-1609220136736-443140cffec6?q=80&w=800&auto=format&fit=crop",
-    slug: "#"
+    image: "https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=800&auto=format&fit=crop",
+    slug: "/blog/understanding-fertility"
   },
   {
     id: 3,
@@ -36,8 +36,8 @@ const blogPosts = [
     date: "Jan 15, 2024",
     author: "Dr. James Wilson",
     category: "Male Fertility",
-    image: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?q=80&w=800&auto=format&fit=crop",
-    slug: "#"
+    image: "https://images.unsplash.com/photo-1530497610245-94d3c16cda28?q=80&w=800&auto=format&fit=crop",
+    slug: "/blog/male-factors-infertility"
   },
   {
     id: 4,
@@ -46,8 +46,8 @@ const blogPosts = [
     date: "Dec 05, 2023",
     author: "Dr. Michael Chen",
     category: "Myths & Facts",
-    image: "https://images.unsplash.com/photo-1530497610245-94d3c16cda28?q=80&w=800&auto=format&fit=crop",
-    slug: "#"
+    image: "https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?q=80&w=800&auto=format&fit=crop",
+    slug: "/blog/sperm-quality-myth"
   },
   {
     id: 5,
@@ -56,8 +56,8 @@ const blogPosts = [
     date: "Nov 20, 2023",
     author: "VB Fertility Team",
     category: "Clinic News",
-    image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=800&auto=format&fit=crop",
-    slug: "#"
+    image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=800&auto=format&fit=crop",
+    slug: "/blog/decade-of-dreams-at-10"
   }
 ];
 

@@ -39,7 +39,7 @@ export default function AboutPage() {
       <section className="relative bg-blue-900 text-white py-24 px-4 overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20">
           <Image 
-            src="https://images.unsplash.com/photo-1584043720379-b13c1cbfaf08?q=80&w=2000&auto=format&fit=crop"
+            src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=2000&auto=format&fit=crop"
             alt="Clinic Interior"
             fill
             className="object-cover"
@@ -61,7 +61,7 @@ export default function AboutPage() {
             
             <div className="relative h-[500px] w-full rounded-3xl overflow-hidden shadow-2xl">
               <Image 
-                src="https://images.unsplash.com/photo-1544126592-807ade215a0b?q=80&w=1000&auto=format&fit=crop"
+                src="https://images.unsplash.com/photo-1551076805-e1869033e561?q=80&w=1000&auto=format&fit=crop"
                 alt="Doctor talking to patients"
                 fill
                 className="object-cover"
@@ -71,10 +71,10 @@ export default function AboutPage() {
             <div className="space-y-6">
               <h2 className="text-3xl md:text-4xl font-heading text-blue-900 mb-4 leading-tight">Our Mission Is Simple: Help You Build Your Family</h2>
               <p className="text-lg text-gray-700 leading-relaxed">
-                Founded with the vision to provide easily accessible, world-class fertility care locally, Vine Branch Fertility Center has grown into an international destination for reproductive endocrinology. 
+                Vine Branch Fertility Center is a state-of-the-art fertility center with a reputation for excellence. We are a one-stop center that provides comprehensive fertility treatment options for male and female fertility challenges. Total diagnostic facilities support all therapeutic functions, making us the preferred center for most modern assisted conception techniques. We are also open for gynecologists of like minds who wish to treat their patients in a high-tech environment.
               </p>
               <p className="text-lg text-gray-700 leading-relaxed">
-                We understand that dealing with infertility can be one of the most challenging experiences a couple can face. That is why our facility was designed not just as a medical clinic, but as a sanctuary. From our luxurious, stress-free waiting lounges to our cutting-edge embryology laboratories, every detail was carefully chosen to optimize your outcome and comfort.
+                <strong>Our Promise:</strong> We promise to provide you with the absolute best service in the fertility care industry. If we fall short, feel free to give our lead gynecologist Dr. Kolade a call or drop him an email. When we exceed your expectations, he’d love to hear that too.
               </p>
               
               <div className="pt-6 border-t border-gray-100 mt-8">
