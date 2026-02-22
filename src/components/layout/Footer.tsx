@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { Mail, Phone, MapPin, Facebook, Instagram, Twitter } from 'lucide-react';
 
 export default function Footer() {
@@ -8,8 +9,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           
           <div>
-            <Link href="/" className="font-heading text-2xl font-semibold tracking-tight text-white mb-6 block">
-              VB Fertility<span className="text-blue-400">.</span>
+            <Link href="/" className="mb-6 block">
+              <Image 
+                src="/images/vb-logo.png" 
+                alt="VB Fertility Logo" 
+                width={180} 
+                height={54} 
+                className="h-12 w-auto object-contain brightness-0 invert"
+              />
             </Link>
             <p className="text-blue-200 mb-6 leading-relaxed">
               World-class fertility treatments with compassionate care. Your journey to parenthood begins here.

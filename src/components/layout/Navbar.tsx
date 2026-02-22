@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Menu, X, Phone, Calendar } from 'lucide-react';
 
 export default function Navbar() {
@@ -12,8 +13,15 @@ export default function Navbar() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           <div className="flex-shrink-0 flex items-center">
-            <Link href="/" className="font-heading text-2xl text-blue-900 font-semibold tracking-tight">
-              VB Fertility<span className="text-blue-500">.</span>
+            <Link href="/" className="flex items-center gap-2">
+              <Image 
+                src="/images/vb-logo.png" 
+                alt="VB Fertility Logo" 
+                width={160} 
+                height={48} 
+                className="h-10 w-auto md:h-12 object-contain"
+                priority
+              />
             </Link>
           </div>
           
