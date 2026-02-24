@@ -51,7 +51,10 @@ export default function Footer() {
               <li><Link href="/treatments/ivf" className="hover:text-white transition-colors">In Vitro Fertilization (IVF)</Link></li>
               <li><Link href="/treatments/iui" className="hover:text-white transition-colors">Intrauterine Insemination (IUI)</Link></li>
               <li><Link href="/treatments/egg-freezing" className="hover:text-white transition-colors">Egg Freezing</Link></li>
+              <li><Link href="/treatments/fertility-testing" className="hover:text-white transition-colors">Sperm washing</Link></li>
+              <li><Link href="/treatments/fertility-testing" className="hover:text-white transition-colors">Frozen embryo transfer (FET)</Link></li>
               <li><Link href="/treatments/genetic-screening" className="hover:text-white transition-colors">Genetic Screening</Link></li>
+              <li><Link href="/treatments/fertility-testing" className="hover:text-white transition-colors">TANDEM</Link></li>
               <li><Link href="/treatments/fertility-testing" className="hover:text-white transition-colors">Fertility Testing</Link></li>
             </ul>
           </div>

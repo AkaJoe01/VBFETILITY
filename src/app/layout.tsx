@@ -10,8 +10,8 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 const outfit = Outfit({ subsets: ['latin'], variable: '--font-outfit' });
 
 export const metadata: Metadata = {
-  title: 'VB Fertility Center | Premium Fertility Care in Lagos',
-  description: 'World-class fertility treatments including IVF, IUI, and Egg Freezing. Start your journey to parenthood with our expert specialists today.',
+  title: 'VB Fertility Center | Premium Fertility Care in Ibadan',
+  description: 'World-class fertility treatments including IVF, IUI, TANDEM, and Egg Freezing. Start your journey to parenthood with our expert specialists today.',
 };
 
 export default function RootLayout({
